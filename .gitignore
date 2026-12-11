@@ -1,0 +1,5 @@
+*.log
+.DS_Store
+demo/frames/
+demo/work/
+__pycache__/
